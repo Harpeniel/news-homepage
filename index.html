@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" class="scrollbar-gutter-stable">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="src/css/output.css">
+  <script src="src/script/index.js" defer></script>
+  <title>Frontend Mentor | News homepage</title>
+</head>
+
+<body class="font-inter">
+  <div class="container mx-auto">
+    <header class="flex justify-between py-6">
+      <img src="src/assets/images/logo.svg" alt="logo image">
+      <nav>
+        <ul class="hidden md:flex md:gap-10">
+          <li><a class="hover:text-[#E26158] transition-all duration-300" href="#">Home</a></li>
+          <li><a class="hover:text-[#E26158] transition-all duration-300" href="#">New</a></li>
+          <li><a class="hover:text-[#E26158] transition-all duration-300" href="#">Popular</a></li>
+          <li><a class="hover:text-[#E26158] transition-all duration-300" href="#">Trending</a></li>
+          <li><a class="hover:text-[#E26158] transition-all duration-300" href="#">Categories</a></li>
+        </ul>
+      </nav>
+      <img id="hamburger-icon" class="md:hidden" src="src/assets/images/icon-menu.svg" alt="hamburger image">
+    </header>
+    <div id="overlay" class="opacity-0 pointer-events-none md:opacity-0 md:pointer-events-none absolute top-0 right-0 bottom-0 left-0 min-h-screen bg-black/50">
+      <nav class="absolute top-0 right-0 w-[75%] h-full bg-white p-8">
+        <img id="icon-close" class="absolute top-5 right-5" src="src/assets/images/icon-menu-close.svg" alt="icon close">
+        <ul class="flex flex-col gap-8">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">New</a></li>
+          <li><a href="#">Popular</a></li>
+          <li><a href="#">Trending</a></li>
+          <li><a href="#">Categories</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div id="grid" class="md:grid md:grid-cols-3 md:grid-rows-2 gap-5 mb-8">
+      <img class="md:col-span-2 max-h-75 w-full object-cover" src="src/assets/images/image-web-3-mobile.jpg"
+        alt="banner image">
+      <h1 class="md:row-start-2 md:col-start-1 text-[40px] font-bold">The Bright Future of Web 3.0?</h1>
+      <div class="md:row-start-2 md:col-start-2">
+        <p class="mb-7">
+          We dive into the next evolution of the web that claims to put the power of the platforms back into the hands
+          of
+          the
+          people.
+          But is it really fulfilling its promise?
+        </p>
+        <button class="font-bold uppercase bg-[#F25D50] px-8 py-3 mb-14 cursor-pointer hover:bg-black hover:text-white transition-all duration-300"> Read more</button>
+      </div>
+
+      <section id="new" class="md:col-start-3 md:row-span-2 bg-black px-5.5 py-7.5 mb-5">
+        <h2 class="text-[#D8AA6B] text-[30px]">New</h2>
+        <div class="border-b-2 border-b-white py-9">
+          <h3 class="text-white font-bold text-2xl hover:text-[#D8AA6B] transition-all duration-300 cursor-pointer">Hydrogen VS Electric Cars</h3>
+          <p class="text-white">
+            Will hydrogen-fueled cars ever catch up to EVs?
+          </p>
+        </div>
+        <div class="py-9 border-b-2 border-b-white">
+          <h3 class="text-white font-bold text-2xl hover:text-[#D8AA6B] transition-all duration-300 cursor-pointer"> The Downsides of AI Artistry
+          </h3>
+          <p class="text-white">
+            What are the possible adverse effects of on-demand AI image generation?
+          </p>
+        </div>
+        <div class="py-9">
+          <h3 class="text-white font-bold text-2xl hover:text-[#D8AA6B] transition-all duration-300 cursor-pointer">Is VC Funding Drying Up?</h3>
+          <p class="text-white"> Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+        </div>
+      </section>
+    </div>
+
+
+    <section id="cards" class="md:flex md:gap-2">
+      <div id="card1" class="flex gap-7 mb-7">
+        <img src="src/assets/images/image-retro-pcs.jpg" alt="retro-pc image" width="102">
+        <div>
+          <p class="font-bold text-4xl text-[#E26158] mb-4">01</p>
+          <h4 class="text-xl text-black font-extrabold mb-4 hover:text-[#E26158] transition-all duration-300 cursor-pointer"> Reviving Retro PCs</h4>
+          <p>
+            What happens when old PCs are given modern upgrades?
+          </p>
+        </div>
+
+      </div>
+
+      <div id="card2" class="flex gap-7 mb-7">
+        <img src="src/assets/images/image-top-laptops.jpg" alt="retro-pc image" width="102">
+        <div>
+          <p class="font-bold text-4xl text-[#E26158] mb-4">02</p>
+          <h4 class="text-xl text-black font-extrabold mb-4 hover:text-[#E26158] transition-all duration-300 cursor-pointer"> Top 10 Laptops of 2022</h4>
+          <p>
+            Our best picks for various needs and budgets.
+          </p>
+        </div>
+
+      </div>
+
+      <div id="card3" class="flex gap-7 mb-7">
+        <img src="src/assets/images/image-gaming-growth.jpg" alt="retro-pc image" width="102">
+        <div>
+          <p class="font-bold text-4xl text-[#E26158] mb-4">03</p>
+          <h4 class="text-xl text-black font-extrabold mb-4 hover:text-[#E26158] transition-all duration-300 cursor-pointer">The Growth of Gaming</h4>
+          <p>
+            How the pandemic has sparked fresh opportunities.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+</body>
+
+</html>
